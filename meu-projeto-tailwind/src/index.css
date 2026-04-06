@@ -1,0 +1,12 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", system-ui, -apple-system, sans-serif;
+
+  --color-brand-dark: #0a0a0a;        /* preto profundo */
+  --color-brand-red: #dc2626;         /* vermelho forte */
+  --color-brand-red-dark: #7f1d1d;    /* vermelho escuro */
+  --color-brand-text: #e5e5e5;        /* cinza claro */
+  --color-brand-button: #b91c1c;      /* vermelho botão */
+}
